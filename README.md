@@ -50,7 +50,7 @@ O circuito elétrico foi modelado e simulado utilizando a plataforma Tinkercad.
 *   🔗 [Acesse a Simulação no Tinkercad](https://www.tinkercad.com/things/3SrQaFL5Oe5-daring-elzing-fulffy?sharecode=g0ddEObKMZL_6Zl3gt_vV_431yjXVzgTkiAUYf8pJY8)
 
 <p align="center">
-  <img src="./simulacao.png" alt="Esquema elétrico do circuito no Tinkercad" width="600px">
+  <img src="./simulacao_tinkercard.jpeg" alt="Esquema elétrico do circuito no Tinkercad" width="600px">
 </p>
 
 ## ⚙️ Código do Projeto
