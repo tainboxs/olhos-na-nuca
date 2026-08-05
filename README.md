@@ -22,6 +22,9 @@ O projeto **"Olhos na Nuca"** consiste em um sistema integrado para bicicletas c
 *   **LED de Alerta** posicionado no guidão, que se acende ao detectar movimento;
 *   **Mini câmera** transmitindo imagens em tempo real para o celular do ciclista, evitando desvios abruptos de trajeto.
 
+https://github.com/user-attachments/assets/b09ea517-af4a-4a5a-bb32-e0de0d61d12c
+
+
 ---
 
 ### 📸 Protótipo em Funcionamento
